@@ -1,0 +1,40 @@
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <img src="${pageContext.request.contextPath}/images/logo.png" alt="Logo" class="footer-logo">
+            <h3>SHRINGAR</h3>
+            <p class="footer-tagline">Beauty &amp; Wellness</p>
+            <p class="footer-desc">
+                Your trusted beauty destination in Kamalpokhari, Kathmandu. Elegant service, warm care,
+                and professional appointment management for every client.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>QUICK LINKS</h4>
+            <ul>
+                <li><a href="${pageContext.request.contextPath}/home">Home</a></li>
+                <li><a href="${pageContext.request.contextPath}/home#about">About</a></li>
+                <li><a href="${pageContext.request.contextPath}/home#services">Services</a></li>
+                <li><a href="${pageContext.request.contextPath}/appointment">Appointment</a></li>
+                <li><a href="${pageContext.request.contextPath}/login">Login</a></li>
+                <li><a href="${pageContext.request.contextPath}/register">Register</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h4>CONTACT</h4>
+            <p><span class="contact-label">Location</span> Kamalpokhari, Kathmandu, Nepal</p>
+            <p><span class="contact-label">Phone</span> +977-9820221306</p>
+            <p><span class="contact-label">Hours</span> Sunday - Saturday, 9:30 AM - 7:00 PM</p>
+            <div class="opening-hours">
+                <strong>Milestone 1 Scope</strong>
+                Appointment booking, user dashboard, admin dashboard, reports, and search filter.
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        &copy; 2026 Shringar Salon. All Rights Reserved.
+    </div>
+</footer>
